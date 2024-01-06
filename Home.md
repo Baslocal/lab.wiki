@@ -1,14 +1,15 @@
+
+Project Overview:
 The goal of this project was to implement a (SIEM) solution, automate the deployment of agents, and aggregate data from Wazuh agents for visualization, CIS Benchmark compliance, and system hardening.
 
 Objective:
-<img width="1182" alt="Pasted Graphic" src="https://github.com/Baslocal/lab/assets/155853534/b8a218d6-5be7-4001-ac83-e0ec37d5e575">
-
-* Implement a SIEM solution for enhanced security <img width="1182" alt="Pasted Graphic" src="https://github.com/Baslocal/lab/assets/155853534/7e692bb4-72a9-4cec-ba65-aab15b08427d"> and monitoring
+* Implement a SIEM solution for enhanced security visibility and monitoring
 * Automate agent deployment where ever possible 
 * Aggregate data from Wazuh agents for analysis and reporting
 * Visualize collected data to gain insights into network activity and potential threats or trends
 * Assess compliance with CIS Benchmarks to identify and address security gaps
-<img width="1182" alt="Pasted Graphic" src="https://github.com/BZaslocal/lab/assets/155853534/1f142350-ac76-4c47-91b5-649b36797d61">
+
+
 Results 
 * Enhanced security visibility and real-time threat detection
 * Simplified agent deployment and centralized management for logs
@@ -21,12 +22,10 @@ Things needed
 -Ubuntu LXC container(suggest using a static IP)
 -Windows server(Agent deployment)
 
+<img width="1182" alt="Pasted Graphic" src="https://github.com/Baslocal/lab/assets/155853534/fef9dd98-984e-4948-b769-4050c7471555">￼
 
-￼
+![Pasted Graphic 1](https://github.com/Baslocal/lab/assets/155853534/d4438e31-8fe9-43eb-9d83-3a1065d303ce)￼
 
-￼
-￼
-
-
+<img width="1168" alt="Screenshot 2023-11-18 at 10 54 21 AM" src="https://github.com/Baslocal/lab/assets/155853534/9182238f-5d5d-4817-bf2f-760cf8eaeac3">
 
 
